@@ -282,7 +282,7 @@ export default function ShowcasePage() {
           </h2>
           <p className="mt-6 max-w-2xl text-sm leading-[2.1] text-ink-sub md:text-base">
             事例化のご協力と引き換えに、1 ページの Web ページを無料で制作してお届けします。
-            先着 10 社・成田と近隣の事業者さま限定、2026 年 5〜12 月の期間限定プランです。
+            先着 10 社・成田と近隣の事業者さま限定、2026 年 5 月〜2027 年 1 月の期間限定プランです。
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-5">
             <Link
